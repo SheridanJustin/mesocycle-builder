@@ -143,6 +143,50 @@ const LOWER_QUADS_B = [
   ex('Seated Calf Raise', 4, ARMS),
 ];
 
+// 8-day cycle for chest, shoulder and arm priority: chest twice with at least two rest days between
+// sessions (Days 1 and 4), a dedicated arms day, back twice, and the whole lower body once on Day 3.
+const CHEST_DELTS_A = [
+  ex('Incline Dumbbell Press', 3, HEAVY),
+  ex('Machine Chest Press', 3, MODERATE),
+  ex('Cable Fly', 3, ARMS),
+  ex('Cable Lateral Raise', 3, LIGHT),
+];
+const BACK_BICEPS = [
+  ex('Lat Pulldown', 3, MODERATE),
+  ex('Seated Cable Row', 3, MODERATE),
+  ex('Barbell Curl', 3, MODERATE),
+  ex('Barbell Wrist Curl', 2, LIGHT),
+];
+const LOWER_ONCE = [
+  ex('Barbell Back Squat', 4, HEAVY),
+  ex('Romanian Deadlift', 3, MODERATE),
+  ex('Leg Extension', 4, ARMS),
+  ex('Lying Leg Curl', 3, ARMS),
+  ex('Standing Calf Raise', 4, ARMS),
+  ex('Seated Calf Raise', 4, ARMS),
+];
+const CHEST_DELTS_B = [
+  ex('Barbell Bench Press', 3, HEAVY),
+  ex('Dumbbell Fly', 3, ARMS),
+  ex('Pec Deck', 3, ARMS),
+  ex('Dumbbell Lateral Raise', 3, LIGHT),
+];
+const ARMS_DAY = [
+  ex('Skull Crusher', 3, MODERATE),
+  ex('Incline Dumbbell Curl', 3, ARMS),
+  ex('Cable Pushdown', 3, ARMS),
+  ex('EZ-Bar Preacher Curl', 3, ARMS),
+  ex('Overhead Cable Triceps Extension', 2, ARMS),
+  ex('Barbell Reverse Wrist Curl', 2, LIGHT),
+];
+const BACK_DELTS = [
+  ex('Pull-Up', 3, HEAVY),
+  ex('T-Bar Row', 3, MODERATE),
+  ex('Machine Lateral Raise', 4, LIGHT),
+  ex('Reverse Pec Deck', 3, LIGHT),
+  ex('Face Pull', 3, LIGHT),
+];
+
 export const MESOCYCLE_TEMPLATES: readonly MesocycleTemplate[] = [
   {
     id: 'full-body-3',
@@ -220,6 +264,14 @@ export const MESOCYCLE_TEMPLATES: readonly MesocycleTemplate[] = [
       '6 of 8 days (8-day cycle). Upper, lower, shoulders & arms, rest, twice through. Shoulders every other day, pull-ups on every upper-body day.',
     mode: 'relative',
     days: [UPPER_PULLUP_A, LOWER_QUADS_A, SHOULDERS_ARMS_A, REST, UPPER_PULLUP_B, LOWER_QUADS_B, SHOULDERS_ARMS_B, REST],
+  },
+  {
+    id: 'chest-arms-priority-8',
+    name: 'Chest, Shoulders & Arms Priority',
+    summary:
+      '6 of 8 days (8-day cycle). Chest twice with two rest days between, a dedicated arms day, back twice, legs once. Rest on Days 5 and 8.',
+    mode: 'relative',
+    days: [CHEST_DELTS_A, BACK_BICEPS, LOWER_ONCE, CHEST_DELTS_B, REST, ARMS_DAY, BACK_DELTS, REST],
   },
 ];
 
