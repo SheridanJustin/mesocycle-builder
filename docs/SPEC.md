@@ -605,6 +605,7 @@ Prebuilt starting points, defined in `packages/shared` (`MESOCYCLE_TEMPLATES`) a
 | Push / Pull / Legs + Upper / Lower | Mon, Tue, Wed, Fri, Sat |
 | Push / Pull / Legs | Mon–Sat |
 | Upper / Lower / Shoulders & Arms | 8-day cycle (numbered days): Days 1–3 and 5–7, rest on Days 4 and 8 |
+| Chest, Shoulders & Arms Priority | 8-day cycle (numbered days): Days 1–4, 6 and 7, rest on Days 5 and 8; chest on Days 1 and 4, arms on Day 6, legs on Day 3 only |
 
 - Every template gives each of the 10 major groups at least its MEV and at most the top of its MAV with the seeded landmarks (a unit test enforces this), uses the board's rep-range presets and RIR 2.
 - **From the list:** "Start from a template" opens a picker (name, description, a strip of the cycle's days (Mon–Sun, or D1…DN for numbered days) showing training days, exercise and set counts per week or per cycle). Picking one creates a mesocycle named after the template, saves its schedule through `PUT /schedule` and opens the board.
